@@ -34,6 +34,7 @@ Open to senior full-stack, backend and hands-on technical-lead roles, particular
 ![Python](https://img.shields.io/badge/Python-1a1b2e?style=flat-square&logo=python&logoColor=e0af68)
 ![Node.js](https://img.shields.io/badge/Node.js-1a1b2e?style=flat-square&logo=nodedotjs&logoColor=9ece6a)
 ![NestJS](https://img.shields.io/badge/NestJS-1a1b2e?style=flat-square&logo=nestjs&logoColor=f7768e)
+![FastAPI](https://img.shields.io/badge/FastAPI-1a1b2e?style=flat-square&logo=fastapi&logoColor=9ece6a)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a1b2e?style=flat-square&logo=postgresql&logoColor=7dcfff)
 ![Drizzle](https://img.shields.io/badge/Drizzle%20ORM-1a1b2e?style=flat-square&logo=databricks&logoColor=c0caf5)
 
@@ -43,7 +44,6 @@ Open to senior full-stack, backend and hands-on technical-lead roles, particular
 ![Docker](https://img.shields.io/badge/Docker-1a1b2e?style=flat-square&logo=docker&logoColor=7aa2f7)
 ![MQTT](https://img.shields.io/badge/MQTT-1a1b2e?style=flat-square&logo=eclipse&logoColor=bb9af7)
 ![Protobuf](https://img.shields.io/badge/Protobuf-1a1b2e?style=flat-square&logo=google&logoColor=7dcfff)
-![Bull Queue](https://img.shields.io/badge/Bull%20Queue-1a1b2e?style=flat-square&logo=npm&logoColor=9ece6a)
 
 **Desktop & Frontend**
 
@@ -53,3 +53,9 @@ Open to senior full-stack, backend and hands-on technical-lead roles, particular
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-1a1b2e?style=flat-square&logo=tailwindcss&logoColor=7dcfff)
 ![Next.js](https://img.shields.io/badge/Next.js-1a1b2e?style=flat-square&logo=nextdotjs&logoColor=c0caf5)
 ![tRPC](https://img.shields.io/badge/tRPC-1a1b2e?style=flat-square&logo=trpc&logoColor=7aa2f7)
+
+**Testing & Delivery**
+
+![Google Test](https://img.shields.io/badge/Google%20Test-1a1b2e?style=flat-square&logo=google&logoColor=7aa2f7)
+![Vitest](https://img.shields.io/badge/Vitest-1a1b2e?style=flat-square&logo=vitest&logoColor=9ece6a)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1a1b2e?style=flat-square&logo=githubactions&logoColor=7dcfff)
