@@ -1,3 +1,12 @@
+**I build the software between a scientist's screen and the machine doing the work: web platforms, instrument control and laboratory automation, from specification to release.**
+
+Senior Full-Stack Software Engineer & Tech Lead at DNA Script, 11 years in software.
+
+[CV site](https://alex-miagotin.github.io/) · [LinkedIn](https://linkedin.com/in/alex-miagotin)
+
+<details>
+<summary><b>More about my work</b></summary>
+
 I'm a senior full-stack engineer and hands-on technical lead with 11 years in software. Since 2021 I've worked at DNA Script, the biotech company behind the Syntax benchtop DNA synthesizer, on the C++ program that controls the instrument, the touchscreen its operators use, and the web console that prepares and sends the runs.
 
 My work usually starts with a problem or a request from the lab. I look for the cause or write down the need, decide on a design with the people concerned, split it into small steps, and build it or hand part of it to a colleague. Each step has clear acceptance criteria, and colleagues in hardware and testing check the result, often on real instruments.
@@ -20,7 +29,7 @@ I like problems where software meets physical equipment — where a bug isn't ju
 
 Open to senior full-stack, backend and hands-on technical-lead roles, particularly in laboratory automation, regulated environments, and software connected to physical systems.
 
-[CV site](https://alex-miagotin.github.io/) · [LinkedIn](https://linkedin.com/in/alex-miagotin)
+</details>
 
 ---
 
