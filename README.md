@@ -1,14 +1,18 @@
-I'm a senior full-stack engineer and hands-on technical lead with 11 years in software, building the software between a scientist's screen and the machine doing the work. Since 2021 I've worked on the laboratory platform of DNA Script, the biotech company behind the Syntax benchtop DNA synthesizer — the React/NestJS web applications scientists use, and the C++ and Electron software that drives the instrument hardware.
+I'm a senior full-stack engineer and hands-on technical lead with 11 years in software. Since 2021 I've worked at DNA Script, the biotech company behind the Syntax benchtop DNA synthesizer, on the C++ program that controls the instrument, the touchscreen its operators use, and the web console that prepares and sends the runs.
 
-What I build:
-- Instrument software: built the Electron and Next.js replacement for the Syntax Qt/QML operator interface — run scheduling, reagent and consumable workflows, run reports, maintenance and diagnostics — with the C++ synthesis and maintenance workflows underneath it connected over MQTT and Protocol Buffers.
-- Web platform: gene-design, plate-layout and laboratory workflow interfaces in React, TypeScript and Tailwind CSS with NestJS and tRPC services behind them, tested with Vitest, and gene design moved off the request path onto an asynchronous pipeline.
-- Authentication and security: built the platform's authentication — cookie-based sessions, multi-factor authentication, brute-force protection and Redis-backed session caching over PostgreSQL — and am now specifying its extension to the instruments.
-- Laboratory automation: extracted the Hamilton liquid-handler controller into its own Rust and Tauri desktop application, replacing its Python backend, connected to the platform through an EMQX broker.
+My work usually starts with a problem or a request from the lab. I look for the cause or write down the need, decide on a design with the people concerned, split it into small steps, and build it or hand part of it to a colleague. Each step has clear acceptance criteria, and colleagues in hardware and testing check the result, often on real instruments.
 
-As technical lead I set the authentication and Hamilton controller architecture, review the team's pull requests, and translate 21 CFR Part 11 requirements into specifications for instrument authentication, access control and audit trails.
+What that looks like in practice:
 
-I work from written specifications with acceptance criteria that development and QA both build and verify against, and investigate failures across the software-hardware boundary with the instrument QA team.
+- Fault investigation: I follow a problem through logs, device messages and code until I can explain it. Then I fix it so that the instrument recovers, or stops with a clear message.
+- Requirements: I turn feedback from researchers and operators into numbered requirements that can be tested.
+- Work across teams: I bring together what chemistry, hardware, software and testing each know, so that a change is ready to build and to check.
+
+As technical lead I also record architecture decisions, review code in TypeScript, Python, C++ and Rust, and look after the build, the installer and the dependency checks. My specification work includes requirements from 21 CFR Part 11.
+
+We're working to follow the new US rules on nucleic acid synthesis screening.
+
+Before that, I built the platform's authentication, moved the Hamilton liquid-handling robot controller into a standalone Rust and Tauri desktop application, and moved gene-design scoring onto an asynchronous Python, FastAPI and Celery pipeline.
 
 Core technologies: TypeScript, Python, React, Node.js, NestJS, tRPC, PostgreSQL, Redis, Vitest, C++, Electron, MQTT, Protocol Buffers, Rust, and Tauri.
 
